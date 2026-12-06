@@ -25,16 +25,5 @@ Heartbeat detection using **mathematical morphology** (no deep learning) followe
 - Patients strictly separated between tuning and testing (no data leakage)
 - Pipeline: filtering → mathematical morphology → peak detection → feature extraction → classification
 
-## 🚀 Getting Started
-```bash
-git clone https://github.com/ROUA329/CardioMorph.git
-cd CardioMorph
-pip install -r requirements.txt
-jupyter notebook   # TODO: name of the main notebook
-```
-
-## 📈 Figures
-<!-- TODO: ECG with detected peaks, confusion matrix -->
-
 ## ⚠️ Disclaimer
 Academic project, not clinically validated.
